@@ -1,14 +1,83 @@
-- title: "Your Talk Title"
-  event: "Conference Name"
-  date: "June 2026"
-  location: "City, Country"
-  description: "One or two lines about what the talk covers."
-  youtube: "dQw4w9WgXcQ"
-  slides: "https://example.com/slides"
-  event_url: "https://example.com/conference"
+- title: "Physician Engagement: Driving Value Through Utilization"
+  event: "IDN Summit, Clinical Operations Track"
+  date: "Fall 2026"
 
-- title: "Your Webinar Title"
-  event: "Webinar Host"
-  date: "March 2026"
-  description: "What the webinar was about."
-  webinar: "https://example.com/webinar-recording"
+- title: "Becoming a Strategic Industry Partner in Value Analysis (physician panel)"
+  event: "AHVAP / SMI Continuing Education Webinar"
+  date: "September 22, 2026"
+
+- title: "Clinical and Clinician Integrated Value Enhancement"
+  event: "SDAHO Annual Convention"
+  date: "September 16-18, 2026"
+
+- title: "Speaker"
+  event: "IDN Summit"
+  date: "Spring 2026"
+
+- title: "Collaboration in Action: The Proven Path to a Clinically Integrated Supply Chain"
+  event: "AHA / AHRMM Webinar"
+  date: "November 19, 2025"
+  # webinar: ""   # add link once found
+
+- title: "Speaker"
+  event: "Kisaco Research Revenue Cycle Management Summit"
+  date: "September 10-12, 2025"
+
+- title: "Hospitals and Medical Debt: Opportunities for Change and Barriers to Action (panel)"
+  event: "Lown Institute: Medical Debt in America Forum"
+  date: "May 15, 2025"
+  location: "Washington, DC"
+  recording: "https://vimeo.com/showcase/11165416/video/1086093351"
+  event_url: "https://lowninstitute.org/register-the-state-of-medical-debt-in-the-u-s/"
+
+- title: "Physician Engagement: Driving Value Through Utilization"
+  event: "IDN Summit, Clinical Operations Track"
+  date: "Spring 2025"
+
+- title: "Physician Engagement: Driving Value Through Utilization"
+  event: "IDN Summit, Clinical Operations Track"
+  date: "Fall 2024"
+
+- title: "Strategic Framework for Clinical Integration of the Supply Chain"
+  event: "AHRMM24 Conference"
+  date: "September 24, 2024"
+
+- title: "Presumptive Financial Assistance Program: $7.8M in added charity care in the first year"
+  event: "HFMA Annual Conference (live podcast)"
+  date: "June 27, 2024"
+  location: "Las Vegas, NV"
+  event_url: "https://hfma.org/?p=85686"
+
+- title: "Evolution of Clinical Engagement with Supply Chain"
+  event: "IDN Summit, Clinical Track"
+  date: "Spring 2024"
+
+- title: "Speaker"
+  event: "ACHE Congress on Healthcare Leadership"
+  date: "March 2024"
+  location: "Chicago, IL"
+
+- title: "Sourcing Best Practices: Engage Physicians in Contracting and Product Standardization"
+  event: "Curvo / HPN Webinar"
+  date: "October 30, 2023"
+  webinar: "https://info.curvolabs.com/webinar/watch-sourcing-best-practices"
+
+- title: "Sourcing Best Practices: Engage Physicians in Contracting and Product Standardization"
+  event: "AHRMM23 Conference"
+  date: "2023"
+  description: "Session attended by 110+ people."
+  event_url: "https://www.curvolabs.com/blog/ppi-sourcing-strategies-to-reduce-clinical-variation"
+
+- title: "Speaker"
+  event: "GHX Summit"
+  date: "May 2023"
+  location: "Chicago, IL"
+
+- title: "Integrating Physician Insights into the Supply Chain"
+  event: "Curvo Webinar"
+  date: "November 14, 2022"
+  webinar: "https://www.curvolabs.com/webinars/integrating-physician-insights-into-the-supply-chain"
+
+- title: "Clinical Learnings from COVID-19"
+  event: "IDN Summit, Clinical Integration Track"
+  date: "Fall 2021"
