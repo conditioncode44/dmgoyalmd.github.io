@@ -17,6 +17,7 @@ permalink: /speaking/
   {% endif %}
 
   <p>
+    {% if talk.recording %}<a class="btn btn-outline" href="{{ talk.recording }}" target="_blank" rel="noopener">Watch recording</a>{% endif %}
     {% if talk.webinar %}<a class="btn btn-outline" href="{{ talk.webinar }}" target="_blank" rel="noopener">Watch webinar</a>{% endif %}
     {% if talk.slides %}<a class="btn btn-outline" href="{{ talk.slides }}" target="_blank" rel="noopener">Slides</a>{% endif %}
     {% if talk.event_url %}<a class="btn btn-outline" href="{{ talk.event_url }}" target="_blank" rel="noopener">Event page</a>{% endif %}
