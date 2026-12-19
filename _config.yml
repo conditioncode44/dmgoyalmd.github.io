@@ -1,0 +1,7 @@
+title: "D M Goyal"
+tagline: "Speaker · Writer · Consultant"
+description: "Talks, writing, and services from Your Name."
+url: "https://dmgoyalmd.com"   # change to your domain
+email: "dmgoyalmd@gmail.com"     # used for the Hire Me button
+author: "Deepak Manmohan Goyal"
+permalink: /blog/:year/:month/:title/

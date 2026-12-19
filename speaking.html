@@ -1,0 +1,25 @@
+---
+layout: default
+title: Speaking
+permalink: /speaking/
+---
+<h1>Speaking</h1>
+<p>Conference talks, keynotes, and webinars. Want me at your event? <a href="{{ '/hire/' | relative_url }}">Get in touch</a>.</p>
+
+{% for talk in site.data.talks %}
+<article class="talk">
+  <h3>{{ talk.title }}</h3>
+  <p class="meta">{{ talk.event }} · {{ talk.date }}{% if talk.location %} · {{ talk.location }}{% endif %}</p>
+  {% if talk.description %}<p>{{ talk.description }}</p>{% endif %}
+
+  {% if talk.youtube %}
+  <div class="video"><iframe src="https://www.youtube.com/embed/{{ talk.youtube }}" title="{{ talk.title }}" loading="lazy" allowfullscreen></iframe></div>
+  {% endif %}
+
+  <p>
+    {% if talk.webinar %}<a class="btn btn-outline" href="{{ talk.webinar }}" target="_blank" rel="noopener">Watch webinar</a>{% endif %}
+    {% if talk.slides %}<a class="btn btn-outline" href="{{ talk.slides }}" target="_blank" rel="noopener">Slides</a>{% endif %}
+    {% if talk.event_url %}<a class="btn btn-outline" href="{{ talk.event_url }}" target="_blank" rel="noopener">Event page</a>{% endif %}
+  </p>
+</article>
+{% endfor %}
