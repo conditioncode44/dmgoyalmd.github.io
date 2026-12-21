@@ -1,0 +1,9 @@
+- title: "Example: Talk slides"
+  description: "One line about what this is and who it helps."
+  type: "Slides"
+  url: "https://example.com/your-file.pdf"
+
+- title: "Example: Value analysis overview"
+  description: "A short guide you can share with colleagues."
+  type: "Guide"
+  url: "https://example.com/another-resource"
