@@ -1,4 +1,9 @@
-- title: "Example: Talk slides"
+- title: "Reimagining charity care: How Monument Health puts patients first"
+  description: "HFM Magazine cover story on the presumptive charity care program."
+  type: "Article"
+  url: "https://www.hfma.org/revenue-cycle/charity-care/reimagining-charity-care/"
+  
+  - title: "Example: Talk slides"
   description: "One line about what this is and who it helps."
   type: "Slides"
   url: "https://example.com/your-file.pdf"
