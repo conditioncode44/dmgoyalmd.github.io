@@ -1,26 +1,8 @@
----
-layout: default
-title: Hire Me
-permalink: /hire/
----
-<h1>Work With Me</h1>
-<p>Here's how I can help.</p>
-
-<div class="cards">
-  <div class="card">
-    <h3>Keynotes &amp; Talks</h3>
-    <p>Book me to speak at your conference, meetup, or company event.</p>
-  </div>
-  <div class="card">
-    <h3>Consulting</h3>
-    <p>Hands-on advice and strategy for your team. Describe your service here.</p>
-  </div>
-  <div class="card">
-    <h3>Workshops &amp; Training</h3>
-    <p>Practical sessions for teams, in person or remote.</p>
-  </div>
-</div>
-
-<p style="margin-top:2rem">
-  <a class="btn btn-primary" href="mailto:{{ site.email }}?subject=Booking%20enquiry">Email me to book</a>
-</p>
+<h2 style="margin-top:2.5rem">Get in touch</h2>
+<form class="contact" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+  <label>Your name<input type="text" name="name" required></label>
+  <label>Your email<input type="email" name="email" required></label>
+  <label>How can I help?<textarea name="message" rows="5" required></textarea></label>
+  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+  <button class="btn btn-primary" type="submit">Send message</button>
+</form>
