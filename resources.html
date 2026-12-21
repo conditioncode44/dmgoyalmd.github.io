@@ -1,0 +1,18 @@
+---
+layout: default
+title: Resources
+permalink: /resources/
+---
+<h1>Resources</h1>
+<p class="lead">Guides, slides, and references from my talks and work, free to use and share.</p>
+
+<div class="cards">
+{% for r in site.data.resources %}
+  <div class="card">
+    {% if r.type %}<p class="eyebrow">{{ r.type }}</p>{% endif %}
+    <h3>{{ r.title }}</h3>
+    <p>{{ r.description }}</p>
+    <a class="btn btn-outline" href="{% if r.url contains 'http' %}{{ r.url }}{% else %}{{ r.url | relative_url }}{% endif %}" target="_blank" rel="noopener">Open</a>
+  </div>
+{% endfor %}
+</div>
