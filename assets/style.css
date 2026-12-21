@@ -79,3 +79,7 @@ nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .hero,.stats,.section,.cta{animation:rise .6s ease both}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* featured panel */
+.featured{margin:2rem 0;padding:1.75rem 1.5rem;border-radius:16px;background:var(--accent-2);border:1px solid var(--line);border-left:6px solid var(--accent)}
+.featured h2{margin:.3rem 0 .6rem}
+.featured p{margin:.4rem 0 1rem}
