@@ -1,5 +1,6 @@
 :root{--bg:#fbf7f2;--fg:#2b1d14;--muted:#6e5a4b;--accent:#6b1f2a;--on-accent:#fff;--accent-2:#f1e6da;--line:#e6d8c8;--card:#f6ede3;--hero:#3a2418}
 @media (prefers-color-scheme:dark){:root{--bg:#1a120d;--fg:#f2e8dc;--muted:#b8a291;--accent:#d4a373;--on-accent:#1a120d;--accent-2:#2a1c14;--line:#3a2a20;--card:#231710;--hero:#2a1710}}
+
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25}
@@ -75,3 +76,6 @@ nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}
 .site-footer{margin-top:4rem;padding:1.5rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 
 /* motion */
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.hero,.stats,.section,.cta{animation:rise .6s ease both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
