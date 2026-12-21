@@ -2,26 +2,51 @@
 layout: default
 title: Home
 ---
-<section class="hero">
-  <h1>{{ site.tagline }}</h1>
-  <p>Hi, I'm {{ site.author }}. I speak at conferences, write about what I learn, and help teams get results.</p>
-  <p>
-    <a class="btn btn-outline" href="{{ '/about/' | relative_url }}">About Me</a>
-    <a class="btn btn-primary" href="{{ '/hire/' | relative_url }}">Hire Me / Buy My Services</a>
-  </p>
+<section class="hero{% if site.photo %} has-photo{% endif %}">
+  <div>
+    <p class="eyebrow">MD · MBA · FACP · FACHE · CPE</p>
+    <h1>Bringing clinicians into the decisions that drive healthcare value.</h1>
+    <p class="lead">I'm Dr. Deepak Goyal. I speak and write on clinically integrated supply chains, physician engagement, and patient-centered financial assistance.</p>
+    <p>
+      <a class="btn btn-primary" href="{{ '/hire/' | relative_url }}">Hire Me</a>
+      <a class="btn btn-outline" href="{{ '/about/' | relative_url }}">About Me</a>
+    </p>
+  </div>
+  {% if site.photo %}<img class="headshot" src="{{ site.photo | relative_url }}" alt="{{ site.author }}">{% endif %}
 </section>
 
-<h2>Latest posts</h2>
-<ul class="post-list">
-{% for post in site.posts limit:5 %}
-  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="meta">{{ post.date | date: "%b %-d, %Y" }}</span></li>
-{% endfor %}
+<ul class="chips">
+  <li>Clinical integration of the supply chain</li>
+  <li>Physician engagement &amp; value analysis</li>
+  <li>Charity care &amp; medical debt</li>
 </ul>
 
-<h2>Recent talks</h2>
-<ul class="post-list">
-{% for talk in site.data.talks limit:3 %}
-  <li>{{ talk.title }} <span class="meta">{{ talk.event }}, {{ talk.date }}</span></li>
-{% endfor %}
-</ul>
-<p><a href="{{ '/speaking/' | relative_url }}">See all speaking engagements →</a></p>
+<p class="strip">Spoken at: AHRMM · HFMA · ACHE Congress · GHX Summit · Lown Institute · IDN Summit · SDAHO</p>
+
+<section class="section">
+  <h2>Recent talks</h2>
+  <div class="cards">
+  {% for talk in site.data.talks limit:3 %}
+    <div class="card">
+      <h3>{{ talk.title }}</h3>
+      <p class="meta">{{ talk.event }} · {{ talk.date }}</p>
+    </div>
+  {% endfor %}
+  </div>
+  <p><a href="{{ '/speaking/' | relative_url }}">See all speaking engagements →</a></p>
+</section>
+
+<section class="section">
+  <h2>Latest writing</h2>
+  <ul class="post-list">
+  {% for post in site.posts limit:3 %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="meta">{{ post.date | date: "%b %-d, %Y" }}</span></li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section class="cta">
+  <h2>Looking for a speaker or advisor?</h2>
+  <p>Keynotes, panels, workshops, and consulting for health systems and industry partners.</p>
+  <a class="btn btn-primary" href="{{ '/hire/' | relative_url }}">Work with me</a>
+</section>
